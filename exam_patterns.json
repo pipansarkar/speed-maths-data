@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updated": "2026-11-27",
+ "version": 9,
+ "updated": "2026-12-07",
  "source": "Estimated from coaching-site analyses of 2025 IBPS/SBI, SSC CGL and RRB NTPC papers (PracticeMock, Oliveboard, TIME, PW, Careers360). Not official. v4 mock structures from 2025 paper analyses (PW, Adda247, PracticeMock, Oliveboard, CareerPower, Careers360, CollegeDekho).",
  "exams": [
   {
@@ -2794,13 +2794,6 @@
  "examDates": [
   {
    "exam": "bank",
-   "name": "SBI Clerk Mains",
-   "date": "2026-11-26",
-   "tentative": true,
-   "source": "Coaching-site reports of SBI notice (26–27 Nov 2026); confirm on sbi.bank.in"
-  },
-  {
-   "exam": "bank",
    "name": "IBPS RRB Office Assistant Prelims",
    "date": "2026-12-06",
    "tentative": true,
@@ -2829,10 +2822,10 @@
   },
   {
    "exam": "railway",
-   "name": "RRB NTPC Graduate CBT-1 (4th week of Dec)",
-   "date": "2026-12-21",
+   "name": "RRB NTPC Graduate CBT-1 (CEN 06/2026; 23, 24, 28-31 Dec)",
+   "date": "2026-12-23",
    "tentative": true,
-   "source": "Reported as tentatively from the 4th week of Dec 2026; exact dates not announced"
+   "source": "Tentative schedule reported 1 Dec 2026 by PW (https://www.pw.live/railway/exams/rrb-ntpc-graduate-cbt-1-exam-date-2026-out) and FreeJobAlert (https://www.freejobalert.com/articles/rrb-ntpc-graduate-level-exam-date-2026-3086564); not verified on rrbcdg.gov.in"
   }
  ]
 }
