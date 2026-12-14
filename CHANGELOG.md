@@ -1,5 +1,11 @@
 # Changelog
 
+## v9 — 2026-12-14
+- examDates: removed SBI Clerk Mains (26 Nov) and IBPS RRB Office Assistant Prelims (6 Dec) as more than 7 days past.
+- examDates: RRB NTPC Graduate CBT-1 now CEN 06/2026, tentative 23, 24, 28, 29, 30, 31 Dec 2026 (first date stored). Source: https://competition.careers360.com/articles/rrb-ntpc-graduate-exam-date-2026-announced-check-cbt-1-schedule-shift-timings , https://testbook.com/news/rrb-ntpc-graduate-exam-date-cen-06-2026-out/
+- Confirmed unchanged: IBPS RRB Officer Scale I Mains 20 Dec, IBPS RRB Office Assistant Mains 30 Jan 2027 (https://www.practicemock.com/blog/ibps-rrb-exam-dates-2026/). IBPS Clerk Mains 27 Dec not independently confirmed.
+- Weights/templates unchanged: no two independent analyses showing a shift.
+
 ## v8 — 2026-11-27
 - Reasoning section: weights for inequality, syllogism, coding-decoding, direction sense, blood relations, ranking and alphabet test in Bank, SSC and Railway.
 - New reasoning mocks (Bank Prelims reasoning, SSC CGL General Intelligence, RRB NTPC reasoning) and reasoning sprints.
